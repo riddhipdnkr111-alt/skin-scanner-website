@@ -1,0 +1,7 @@
+{
+  "name": "AI-Powered Skin Scanner",
+  "description": "An AI-powered application that uses your camera to analyze your skin for tone, pores, acne, and wrinkles. It provides personalized skincare suggestions and tracks your skin's improvement over time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
